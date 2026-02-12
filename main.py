@@ -17,10 +17,10 @@ def solve():
         v = int(parts[1].strip())
         dist = float(parts[2].strip())
         
-        if u not in graph:
-            graph[u] = []
+        if u not in graph: graph[u] = []
+        if v not in graph: graph[v] = []
         graph[u].append((v, dist))
-        
+        graph[v].append((u, dist))
         nodes.update([u, v])
 
     max_dist = -1.0
